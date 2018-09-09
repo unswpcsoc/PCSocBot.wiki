@@ -1,5 +1,6 @@
 ## Dependencies
 **Note: These aren't covered by `./install.sh`, use your own package manager (e.g. `apt`) to get these.**
+
 *`python3` with `pip3`
 * `ffmpeg` or the other one
 
