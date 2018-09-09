@@ -13,6 +13,6 @@ Run `bot.py` or `server.py` for a keep-alive version that persists through crash
 ## Contributing
 You know the deal, open an issue or PR and we'll get to it eventually.
 
-Code-base is very, very extensible thanks to Matt, just look in `commands` and see how things go.
+Code-base is very, *very* extensible thanks to Matt, just look in `commands` and see how things go.
 
 [Read the discord.py docs](https://discordpy.readthedocs.io/en/latest/api.html)
