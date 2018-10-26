@@ -22,7 +22,7 @@ To get these, you'll need to:
 
 * YouTube: [Follow these instructions](https://developers.google.com/youtube/v3/getting-started) and get your API Key.
 
-* Twitch: Go to [your developer dashboard](https://glass.twitch.tv/console) and ask @Prant if you need further help because I didn't set it up ¯\_(ツ)_/¯
+* Twitch: Go to [your developer dashboard](https://glass.twitch.tv/console) and ask @Prant if you need further help because I didn't set it up ¯\\_(ツ)_/¯
 
 If you're forking and you only want the core Discord stuff, you'll have to go and manually exclude the relevant files (`music.py`, `twich.py`) from `commands/__init__.py` and comment a line from `bot.py`. Yes, it's a pain in the neck, we're working on it.
 
