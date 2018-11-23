@@ -3,14 +3,31 @@ Welcome to the PCSocBot wiki!
 # General Info
 
 ## Dependencies
-**Note: These aren't covered by `install.sh`, use your own package manager (e.g. `apt`) to get these.**
+~~**Note: These aren't covered by `install.sh`, use your own package manager (e.g. `apt`) to get these.**~~
+
+**`install.sh` is deprecated; refer to the Setup section.**
 
 * `python3` with `pip3`, `python3-setuptools`, `python3-dev`
-* `ffmpeg` or `avconv` (ffmpeg is preferred; don't ask why)
+* `ffmpeg`
 * `libffi-dev`
 
-## Installation
-Run `install.sh` to install required pip3 dependencies.
+## Setup
+~~Run `install.sh` to install required pip3 dependencies.~~
+
+### Virtual Environment
+I know your eyes are glazing over right now when you read "Virtual Environments", but it's actually easier (and more important) than you think!
+
+1. Get `venv`
+If you have `python3`, you'll have the [venv](https://docs.python.org/3/library/venv.html) module already!
+
+2. Setup your virtual environment
+Run `python3 -m venv env` in the root directory.
+
+3. Get in/out of your new virtual environment
+To enter your shiny new virtual environment, run `source env/bin/activate`.
+You'll know if you're in your virtual environment if you can see `(env)` above or before your prompt, like so:
+```
+>source env/bin/activate
 
 ## Running
 Run `bot.py` or `server.sh` for a keep-alive version that persists through crashes.
