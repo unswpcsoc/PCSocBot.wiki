@@ -1,9 +1,7 @@
 Welcome to the PCSocBot wiki!
 
 # Dependencies
-~~**Note: These aren't covered by `install.sh`, use your own package manager (e.g. `apt`) to get these.**~~
-
-**`install.sh` is deprecated; refer to the Setup section.**
+You'll need to use your package manager to get these (e.g. `apt`).
 
 * `python3` with `pip3`, `python3-setuptools`, `python3-dev`
 * `ffmpeg`
