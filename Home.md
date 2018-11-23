@@ -15,7 +15,9 @@ Welcome to the PCSocBot wiki!
 ~~Run `install.sh` to install required pip3 dependencies.~~
 
 ### Virtual Environment
-I know your eyes are glazing over right now when you read "Virtual Environments", but it's actually easier (and more important) than you think!
+I know your eyes are glazing over right now, but it's actually easier (and more important) than you think!
+
+You can get virtual environments up and running in 3 easy steps:
 
 1. Get `venv`
 If you have `python3`, you'll have the [venv](https://docs.python.org/3/library/venv.html) module already!
@@ -27,7 +29,15 @@ Run `python3 -m venv env` in the root directory.
 To enter your shiny new virtual environment, run `source env/bin/activate`.
 You'll know if you're in your virtual environment if you can see `(env)` above or before your prompt, like so:
 ```
->source env/bin/activate
+$ source env/bin/activate
+(env) $ 
+```
+To leave your virtual environment, run `deactivate`.
+
+### Requirements
+Run `pip3 install -r requirements.txt`. Make sure you're in your virtual environment!
+
+And you're basically done!
 
 ## Running
 Run `bot.py` or `server.sh` for a keep-alive version that persists through crashes.
