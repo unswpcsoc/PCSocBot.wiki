@@ -1,14 +1,26 @@
 Welcome to the PCSocBot wiki!
 
 # Dependencies
-You'll need to use your package manager to get these (e.g. `apt`).
+* `ffmpeg` (Version 2.8.15 or greater is preferred)
+* `python3.6` (3.7 breaks discord.py)
 
-* `python3` with `pip3`, `python3-setuptools`, `python3-dev`
-* `ffmpeg`
+## Linux
+You'll need to use your package manager to get these (e.g. `apt`, `pacman`, etc.).
+
 * `libffi-dev`
+* `python3-dev` (not sure about this one; try without and see what happens)
+
+## MacOS
+Things are a bit broken in Mac Land. [Here's how to fix it](https://github.com/Rapptz/discord.py/issues/423#issuecomment-272093801)
+
+## Windows
+Good one.
+
+If you're really set on doing this, install WSL/Ubuntu from the Windows Store. This will give you a Ubuntu shell from which you can work off. I recommend installing a different terminal emulator (e.g. [cmder](http://cmder.net) or [conemu](https://conemu.github.io/)) and pointing the shell at WSL instead.
+
+Then, get the Linux dependencies and continue with setup.
 
 # Setup
-~~Run `install.sh` to install required pip3 dependencies.~~
 
 ## Virtual Environment
 I know your eyes are glazing over right now, but it's actually easier (and more important) than you think!
@@ -21,7 +33,7 @@ If you have `python3`, you'll have the [venv](https://docs.python.org/3/library/
 
 ### Setup your virtual environment
 
-Run `python3 -m venv env` in the root directory.
+Run `python3 -m venv env` in the root directory. If you have multiple python versions installed, use `python3.6`.
 
 ### Get in/out of your new virtual environment
 
@@ -50,13 +62,20 @@ To get these, you'll need to:
 
 * Twitch: Go to [your developer dashboard](https://glass.twitch.tv/console) and ask @Prant if you need further help because I didn't set it up ¯\\\_(ツ)\_/¯
 
-If you're forking and you only want the core Discord stuff, you'll have to go and manually exclude the relevant files (`music.py`, `twich.py`) from `commands/__init__.py` and comment a line from `bot.py`. Yes, it's a pain in the neck, we're working on it.
+Make sure you test on your own server. If you are really stuck, ask us and we can guide you through the process.
+
+If you only want the core Discord stuff to use in your own bot, you'll have to go and manually exclude the relevant files (`music.py`, `twich.py`) from `commands/__init__.py` and comment a few lines from `bot.py`.
 
 # Contributing
-You know the deal, open an issue or PR and we'll get to it eventually.
+You know the deal, open an issue or PR and we'll get to it eventually. If you're not sure how, [follow this handy guide](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
 
-Code-base is very, *very* extensible thanks to Matt, just look in `commands` and see how things go. Notable good examples are `pingpong.py`, `mod.py` to start and `someone.py` for something more *spicy* 🔥.
+Code-base is very, *very* extensible thanks to Matt, just look in `commands` and see how things go. Notable good examples are `pingpong.py`, `mod.py` to start and `someone.py` for something more *spicy* 🔥. 
 
+If you really want to dive in and learn how things are done, check out `/bot.py` and `/commands/base.py`.
+
+Check out some of the current issues to see what needs to be worked on. Make a new issue if you want to work on something.
+
+# Resources
 [Read the discord.py docs](https://discordpy.readthedocs.io/en/latest/api.html)
 
-Ping us in our [Discord](https://discord.gg/unswpcsoc) in #programming for hand-holding.
+[Discord](https://discord.gg/unswpcsoc) - Ping us in #programming for hand-holding.
