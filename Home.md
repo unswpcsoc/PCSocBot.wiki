@@ -4,6 +4,16 @@ Welcome to the PCSocBot wiki!
 * `ffmpeg` (Version 2.8.15 or greater is preferred)
 * `python3.6` (3.7 breaks discord.py)
 
+Note: If you're on Ubuntu and want the latest version of ffmpeg (latest versions perform better and are less error-prone when dealing with youtube-dl), do 
+```bash
+sudo add-apt-repository ppa:jonathonf/ffmpeg-4 -y
+sudo apt update
+sudo apt install ffmpeg -y
+```
+(`-y` means say yes to everything)
+
+This will add the unofficial repository `jonathonf`, don't do this if you don't trust the author/repo!
+
 ## Linux
 You'll need to use your package manager to get these (e.g. `apt`, `pacman`, etc.).
 
