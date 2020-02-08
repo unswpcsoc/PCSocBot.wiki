@@ -58,12 +58,8 @@ To leave your virtual environment, run `deactivate`.
 ## Requirements
 Run `pip3 install -r requirements.txt`. Make sure you're in your virtual environment!
 
-And you're basically done! If you'd like to know more, I used [this article](https://realpython.com/python-virtual-environments-a-primer/) as a reference.
-
-# Running
-Run `bot.py` or `server.sh` for a keep-alive version that persists through crashes.
-
-Currently, you'll need 3 API keys to actually run the bot: Discord (`export TOKEN=[YOUR KEY HERE]`), YouTube (`export YT_API=[YOUR KEY HERE]`), and Twitch (`export CLIENT_ID=[YOUR KEY HERE]`).
+## API Keys
+Currently, you'll need 3 API keys to actually run the bot: Discord, YouTube, and Twitch. `default.ini` first needs to be duplicated and renamed to `config.ini`, where you need to add API keys for these three services. `config.ini` is in the `.gitignore`, so this won't be pushed live.
 
 To get these, you'll need to:
 * Discord: Go to [your developer dashboard](https://discordapp.com/developers) and make a new application with bot scopes. To invite it to your server, you can use the OAuth2 link generator (under the OAuth2 tab of your Application's dashboard) to generate a link to invite your bot.
@@ -72,9 +68,14 @@ To get these, you'll need to:
 
 * Twitch: Go to [your developer dashboard](https://glass.twitch.tv/console) and ask @Prant if you need further help because I didn't set it up ¯\\\_(ツ)\_/¯
 
+And you're basically done! If you'd like to know more, I used [this article](https://realpython.com/python-virtual-environments-a-primer/) as a reference.
+
+# Running
+Run `bot.py` or `server.sh` for a keep-alive version that persists through crashes.
+
 Make sure you test on your own server. If you are really stuck, ask us and we can guide you through the process.
 
-If you only want the core Discord stuff to use in your own bot, you'll have to go and manually exclude the relevant files (`music.py`, `twich.py`) from `commands/__init__.py` and comment a few lines from `bot.py`.
+If you only want the core Discord stuff to use in your own bot, you can ignore commands by adding them in your `config.ini` file.
 
 # Contributing
 You know the deal, open an issue or PR and we'll get to it eventually. If you're not sure how, [follow this handy guide](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
